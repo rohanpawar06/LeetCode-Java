@@ -38,13 +38,13 @@ LeetCode-Java
 |------------|--------|
 | Easy | 63 |
 | Medium | 86 |
-| Hard | 36 |
+| Hard | 37 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3947. Maximum Number of Items From Sale II** — Medium
+- **2076. Process Restricted Friend Requests** — Hard
 
 ---
 
