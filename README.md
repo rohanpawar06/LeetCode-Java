@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 63 |
-| Medium | 86 |
+| Medium | 87 |
 | Hard | 37 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2076. Process Restricted Friend Requests** — Hard
+- **1357. Apply Discount Every n Orders** — Medium
 
 ---
 
