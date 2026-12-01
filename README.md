@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 63 |
-| Medium | 87 |
+| Medium | 88 |
 | Hard | 37 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1357. Apply Discount Every n Orders** — Medium
+- **1201. Ugly Number III** — Medium
 
 ---
 
