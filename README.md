@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 63 |
-| Medium | 88 |
+| Medium | 89 |
 | Hard | 37 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1201. Ugly Number III** — Medium
+- **1202. Smallest String With Swaps** — Medium
 
 ---
 
