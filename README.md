@@ -38,13 +38,13 @@ LeetCode-Java
 |------------|--------|
 | Easy | 63 |
 | Medium | 89 |
-| Hard | 37 |
+| Hard | 38 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1202. Smallest String With Swaps** — Medium
+- **1203. Sort Items by Groups Respecting Dependencies** — Hard
 
 ---
 
