@@ -36,7 +36,7 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 63 |
+| Easy | 64 |
 | Medium | 89 |
 | Hard | 38 |
 
@@ -44,7 +44,7 @@ LeetCode-Java
 
 ## 📝 Latest Problem
 
-- **1203. Sort Items by Groups Respecting Dependencies** — Hard
+- **3884. First Matching Character From Both Ends** — Easy
 
 ---
 
