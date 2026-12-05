@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 89 |
+| Medium | 90 |
 | Hard | 38 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3884. First Matching Character From Both Ends** — Easy
+- **3561. Resulting String After Adjacent Removals** — Medium
 
 ---
 
