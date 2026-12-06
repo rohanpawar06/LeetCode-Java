@@ -38,13 +38,13 @@ LeetCode-Java
 |------------|--------|
 | Easy | 64 |
 | Medium | 90 |
-| Hard | 38 |
+| Hard | 39 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3561. Resulting String After Adjacent Removals** — Medium
+- **2097. Valid Arrangement of Pairs** — Hard
 
 ---
 
