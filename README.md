@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 90 |
+| Medium | 91 |
 | Hard | 39 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2097. Valid Arrangement of Pairs** — Hard
+- **2086. Minimum Number of Food Buckets to Feed the Hamsters** — Medium
 
 ---
 
