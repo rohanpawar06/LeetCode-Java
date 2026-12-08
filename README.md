@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 91 |
+| Medium | 92 |
 | Hard | 39 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2086. Minimum Number of Food Buckets to Feed the Hamsters** — Medium
+- **2256. Minimum Average Difference** — Medium
 
 ---
 
