@@ -38,13 +38,13 @@ LeetCode-Java
 |------------|--------|
 | Easy | 64 |
 | Medium | 92 |
-| Hard | 39 |
+| Hard | 40 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2256. Minimum Average Difference** — Medium
+- **2301. Match Substring After Replacement** — Hard
 
 ---
 
