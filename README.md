@@ -37,14 +37,14 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 92 |
+| Medium | 93 |
 | Hard | 40 |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2301. Match Substring After Replacement** — Hard
+- **2295. Replace Elements in an Array** — Medium
 
 ---
 
