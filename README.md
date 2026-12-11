@@ -37,14 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 93 |
+| Medium | 94 |
 | Hard | 40 |
+| **Total** | **198** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2295. Replace Elements in an Array** — Medium
+- **3983. Subsequence After One Replacement** — Medium
 
 ---
 
