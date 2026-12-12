@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 94 |
+| Medium | 95 |
 | Hard | 40 |
-| **Total** | **198** |
+| **Total** | **199** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3983. Subsequence After One Replacement** — Medium
+- **3732. Maximum Product of Three Elements After One Replacement** — Medium
 
 ---
 
