@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 95 |
+| Medium | 96 |
 | Hard | 40 |
-| **Total** | **199** |
+| **Total** | **200** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3732. Maximum Product of Three Elements After One Replacement** — Medium
+- **2088. Count Fertile Pyramids in a Land** — Medium
 
 ---
 
