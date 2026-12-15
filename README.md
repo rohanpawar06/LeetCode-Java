@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 96 |
+| Medium | 97 |
 | Hard | 40 |
-| **Total** | **200** |
+| **Total** | **201** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2088. Count Fertile Pyramids in a Land** — Medium
+- **1992. Find All Groups of Farmland** — Medium
 
 ---
 
