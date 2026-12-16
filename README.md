@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 97 |
+| Medium | 98 |
 | Hard | 40 |
-| **Total** | **201** |
+| **Total** | **202** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1992. Find All Groups of Farmland** — Medium
+- **3738. Longest Non-Decreasing Subarray After Replacing at Most One Element** — Medium
 
 ---
 
