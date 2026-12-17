@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 64 |
-| Medium | 98 |
+| Medium | 99 |
 | Hard | 40 |
-| **Total** | **202** |
+| **Total** | **203** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3738. Longest Non-Decreasing Subarray After Replacing at Most One Element** — Medium
+- **3872. Longest Arithmetic Sequence After Changing at Most One Element** — Medium
 
 ---
 
