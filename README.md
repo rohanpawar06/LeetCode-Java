@@ -38,14 +38,14 @@ LeetCode-Java
 |------------|--------|
 | Easy | 64 |
 | Medium | 99 |
-| Hard | 40 |
-| **Total** | **203** |
+| Hard | 41 |
+| **Total** | **204** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3872. Longest Arithmetic Sequence After Changing at Most One Element** — Medium
+- **3500. Minimum Cost to Divide Array Into Subarrays** — Hard
 
 ---
 
