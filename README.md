@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 64 |
+| Easy | 65 |
 | Medium | 99 |
 | Hard | 41 |
-| **Total** | **204** |
+| **Total** | **205** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3500. Minimum Cost to Divide Array Into Subarrays** — Hard
+- **1961. Check If String Is a Prefix of Array** — Easy
 
 ---
 
