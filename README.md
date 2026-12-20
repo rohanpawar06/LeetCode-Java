@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 65 |
-| Medium | 99 |
+| Medium | 100 |
 | Hard | 41 |
-| **Total** | **205** |
+| **Total** | **206** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1961. Check If String Is a Prefix of Array** — Easy
+- **2104. Sum of Subarray Ranges** — Medium
 
 ---
 
