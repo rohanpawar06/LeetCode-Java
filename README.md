@@ -38,14 +38,14 @@ LeetCode-Java
 |------------|--------|
 | Easy | 65 |
 | Medium | 100 |
-| Hard | 41 |
-| **Total** | **206** |
+| Hard | 42 |
+| **Total** | **207** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2104. Sum of Subarray Ranges** — Medium
+- **2060. Check if an Original String Exists Given Two Encoded Strings** — Hard
 
 ---
 
