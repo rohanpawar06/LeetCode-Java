@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 65 |
+| Easy | 66 |
 | Medium | 100 |
 | Hard | 42 |
-| **Total** | **207** |
+| **Total** | **208** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2060. Check if an Original String Exists Given Two Encoded Strings** — Hard
+- **3545. Minimum Deletions for at Most K Distinct Characters** — Easy
 
 ---
 
