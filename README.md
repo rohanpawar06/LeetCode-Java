@@ -38,14 +38,14 @@ LeetCode-Java
 |------------|--------|
 | Easy | 66 |
 | Medium | 100 |
-| Hard | 42 |
-| **Total** | **208** |
+| Hard | 43 |
+| **Total** | **209** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3545. Minimum Deletions for at Most K Distinct Characters** — Easy
+- **2262. Total Appeal of A String** — Hard
 
 ---
 
