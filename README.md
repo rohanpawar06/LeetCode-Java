@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 66 |
-| Medium | 100 |
+| Medium | 101 |
 | Hard | 43 |
-| **Total** | **209** |
+| **Total** | **210** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2262. Total Appeal of A String** — Hard
+- **319. Bulb Switcher** — Medium
 
 ---
 
