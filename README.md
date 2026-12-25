@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 66 |
-| Medium | 101 |
+| Medium | 102 |
 | Hard | 43 |
-| **Total** | **210** |
+| **Total** | **211** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **319. Bulb Switcher** — Medium
+- **672. Bulb Switcher II** — Medium
 
 ---
 
