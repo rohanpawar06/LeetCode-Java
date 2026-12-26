@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 66 |
+| Easy | 67 |
 | Medium | 102 |
 | Hard | 43 |
-| **Total** | **211** |
+| **Total** | **212** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **672. Bulb Switcher II** — Medium
+- **3842. Toggle Light Bulbs** — Easy
 
 ---
 
