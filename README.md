@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 67 |
+| Easy | 68 |
 | Medium | 102 |
 | Hard | 43 |
-| **Total** | **212** |
+| **Total** | **213** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3842. Toggle Light Bulbs** — Easy
+- **3894. Traffic Signal Color** — Easy
 
 ---
 
