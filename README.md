@@ -37,15 +37,15 @@ LeetCode-Java
 | Difficulty | Solved |
 |------------|--------|
 | Easy | 68 |
-| Medium | 102 |
+| Medium | 103 |
 | Hard | 43 |
-| **Total** | **213** |
+| **Total** | **214** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3894. Traffic Signal Color** — Easy
+- **3964. Minimum Lights to Illuminate a Road** — Medium
 
 ---
 
