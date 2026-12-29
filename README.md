@@ -38,14 +38,14 @@ LeetCode-Java
 |------------|--------|
 | Easy | 68 |
 | Medium | 103 |
-| Hard | 43 |
-| **Total** | **214** |
+| Hard | 44 |
+| **Total** | **215** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3964. Minimum Lights to Illuminate a Road** — Medium
+- **3530. Maximum Profit from Valid Topological Order in DAG** — Hard
 
 ---
 
