@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 68 |
+| Easy | 69 |
 | Medium | 103 |
 | Hard | 44 |
-| **Total** | **215** |
+| **Total** | **216** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **3530. Maximum Profit from Valid Topological Order in DAG** — Hard
+- **2053. Kth Distinct String in an Array** — Easy
 
 ---
 
