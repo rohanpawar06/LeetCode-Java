@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 69 |
+| Easy | 70 |
 | Medium | 103 |
 | Hard | 44 |
-| **Total** | **216** |
+| **Total** | **217** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **2053. Kth Distinct String in an Array** — Easy
+- **1791. Find Center of Star Graph** — Easy
 
 ---
 
