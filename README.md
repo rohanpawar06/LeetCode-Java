@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 70 |
+| Easy | 71 |
 | Medium | 103 |
 | Hard | 44 |
-| **Total** | **217** |
+| **Total** | **218** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **1791. Find Center of Star Graph** — Easy
+- **278. First Bad Version** — Easy
 
 ---
 
