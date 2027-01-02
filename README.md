@@ -36,16 +36,16 @@ LeetCode-Java
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 71 |
+| Easy | 72 |
 | Medium | 103 |
 | Hard | 44 |
-| **Total** | **218** |
+| **Total** | **219** |
 
 ---
 
 ## 📝 Latest Problem
 
-- **278. First Bad Version** — Easy
+- **1796. Second Largest Digit in a String** — Easy
 
 ---
 
